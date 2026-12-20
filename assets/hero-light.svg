@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Devansh Kaila — Forward Deployed Engineer Intern at Sagepilot AI">
+  <defs>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e9e2d6" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-light" cx="82%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#c2410c" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#c2410c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topbar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c2410c" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#c2410c" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#ea580c" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#c2410c" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .pulse-light { animation: p-light 2.6s ease-in-out infinite; }
+      @keyframes p-light { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="16" fill="#f6f3ed" stroke="#dad1c3"/>
+  <rect x="1" y="1" width="1198" height="308" rx="15.5" fill="url(#grid-light)" opacity="0.85"/>
+  <rect x="1" y="1" width="1198" height="308" rx="15.5" fill="url(#glow-light)"/>
+  <rect x="1" y="0.5" width="1198" height="2" rx="1" fill="url(#topbar-light)"/>
+
+  <!-- Subtle architectural node topology on right -->
+  <g opacity="0.92">
+    <line x1="870" y1="88" x2="965" y2="62" stroke="#dad1c3" stroke-width="1.2"/>
+    <line x1="965" y1="62" x2="1078" y2="96" stroke="#dad1c3" stroke-width="1.2"/>
+    <line x1="870" y1="88" x2="932" y2="162" stroke="#dad1c3" stroke-width="1.2"/>
+    <line x1="965" y1="62" x2="1020" y2="152" stroke="#c2410c" stroke-opacity="0.42" stroke-width="1.3"/>
+    <line x1="932" y1="162" x2="1020" y2="152" stroke="#dad1c3" stroke-width="1.2"/>
+    <line x1="1020" y1="152" x2="1078" y2="96" stroke="#dad1c3" stroke-width="1.2"/>
+    <line x1="1020" y1="152" x2="1116" y2="188" stroke="#c2410c" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <line x1="932" y1="162" x2="996" y2="218" stroke="#dad1c3" stroke-width="1.2"/>
+    <line x1="996" y1="218" x2="1116" y2="188" stroke="#dad1c3" stroke-width="1.2"/>
+    <line x1="842" y1="196" x2="932" y2="162" stroke="#dad1c3" stroke-width="1.2" stroke-dasharray="3 4"/>
+
+    <!-- Nodes -->
+    <circle cx="870" cy="88" r="18" fill="#fffdfa" stroke="#dad1c3"/>
+    <text x="870" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#57534e">RAG</text>
+
+    <circle cx="965" cy="62" r="21" fill="#fffdfa" stroke="#c2410c" stroke-opacity="0.22"/>
+    <text x="965" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#c2410c">LLM</text>
+
+    <circle cx="1078" cy="96" r="17" fill="#fffdfa" stroke="#dad1c3"/>
+    <text x="1078" y="100" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#57534e">API</text>
+
+    <circle cx="932" cy="162" r="20" fill="#fffdfa" stroke="#dad1c3"/>
+    <text x="932" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#57534e">EVAL</text>
+
+    <circle cx="1020" cy="152" r="26" fill="#efeae1" stroke="#c2410c" stroke-opacity="0.65" stroke-width="1.4"/>
+    <circle cx="1020" cy="152" r="34" fill="none" stroke="#c2410c" stroke-opacity="0.16"/>
+    <text x="1020" y="150" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#1c1917">AGENT</text>
+    <text x="1020" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" fill="#c2410c">LOOP</text>
+
+    <circle cx="1116" cy="188" r="18" fill="#fffdfa" stroke="#dad1c3"/>
+    <text x="1116" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#57534e">IDE</text>
+
+    <circle cx="996" cy="218" r="16" fill="#fffdfa" stroke="#dad1c3"/>
+    <text x="996" y="222" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#57534e">RL</text>
+
+    <circle cx="842" cy="196" r="16" fill="#fffdfa" stroke="#dad1c3"/>
+    <text x="842" y="200" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#57534e">K8S</text>
+  </g>
+
+  <!-- DK Monogram + Status Pill -->
+  <rect x="48" y="40" width="44" height="44" rx="11" fill="#fffdfa" stroke="#c2410c" stroke-opacity="0.58" stroke-width="1.4"/>
+  <text x="70" y="68" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.6" fill="#1c1917">DK</text>
+
+  <rect x="108" y="46" width="330" height="32" rx="16" fill="#fffdfa" stroke="#dad1c3"/>
+  <circle cx="126" cy="62" r="4.2" fill="#059669" class="pulse-light"/>
+  <text x="140" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="0.55" fill="#57534e">OPEN TO AI / FDE ROLES &#183; BENGALURU, IN</text>
+
+  <!-- Main Display Heading -->
+  <text x="48" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="750" letter-spacing="-1.8" fill="#1c1917">Devansh Kaila</text>
+  <rect x="48" y="164" width="64" height="3" rx="1.5" fill="#c2410c"/>
+
+  <!-- Role & Tagline -->
+  <text x="48" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#c2410c">Forward Deployed Engineer Intern @ Sagepilot AI</text>
+  <text x="48" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#57534e">I engineer agentic AI systems, grounded RAG pipelines,</text>
+  <text x="48" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#57534e">streaming infra, and developer tools built for real workflows.</text>
+
+  <!-- Bottom hairline telemetry bar -->
+  <line x1="48" y1="256" x2="1152" y2="256" stroke="#e6dfd3" stroke-width="1"/>
+  <text x="48" y="281" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#78716c">AMRITA CS &amp; AI &apos;27  &#183;  CGPA 8.41</text>
+  <text x="330" y="281" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#78716c">EX-TECH LEAD @ NEUR&#216;N AI CLUB</text>
+  <text x="615" y="281" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#78716c">IEEE ICSSAS &apos;26 AUTHOR</text>
+  <text x="1152" y="281" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#c2410c">devansh-kaila.vercel.app &#8599;</text>
+</svg>
