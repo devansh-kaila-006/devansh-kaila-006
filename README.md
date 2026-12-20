@@ -9,15 +9,14 @@
 
   <br /><br />
 
-  <a href="https://devansh-kaila.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-devansh--kaila.vercel.app-F59E0B?style=flat-square&labelColor=171512" alt="Live Portfolio" /></a>
+  <a href="https://devansh-kaila.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-live-F59E0B?style=flat-square&labelColor=171512" alt="Live Portfolio" /></a>
   <a href="https://www.linkedin.com/in/devansh-kaila/"><img src="https://img.shields.io/badge/LinkedIn-devansh--kaila-F4F1EA?style=flat-square&labelColor=171512" alt="LinkedIn" /></a>
-  <a href="https://open-vsx.org/extension/devansh-kaila-006/agentic-ide-assistant"><img src="https://img.shields.io/badge/Open_VSX-Agentic_IDE_7.2K+-F59E0B?style=flat-square&labelColor=171512" alt="Agentic IDE Assistant on Open VSX" /></a>
-  <a href="https://open-vsx.org/extension/devansh-kaila-006/standup-autobot"><img src="https://img.shields.io/badge/Open_VSX-Standup_Autobot_6.7K+-10B981?style=flat-square&labelColor=171512" alt="Standup Autobot on Open VSX" /></a>
-  <a href="https://ieeexplore.ieee.org/document/11559418/"><img src="https://img.shields.io/badge/IEEE_Xplore-ICSSAS_2026-F4F1EA?style=flat-square&labelColor=171512" alt="IEEE ICSSAS 2026 Paper" /></a>
+  <a href="https://open-vsx.org/extension/devansh-kaila-006/agentic-ide-assistant"><img src="https://img.shields.io/badge/Open_VSX-14K+_downloads-10B981?style=flat-square&labelColor=171512" alt="Open VSX Extensions" /></a>
+  <a href="https://ieeexplore.ieee.org/document/11559418/"><img src="https://img.shields.io/badge/IEEE-ICSSAS_'26-F4F1EA?style=flat-square&labelColor=171512" alt="IEEE ICSSAS 2026 Paper" /></a>
 
   <p>
     <sub>
-      Preview the portfolio in 5 full themes:&nbsp;
+      5 themes:&nbsp;
       <a href="https://devansh-kaila.vercel.app/?theme=carbon"><strong>Carbon Amber</strong></a> ·
       <a href="https://devansh-kaila.vercel.app/?theme=obsidian">Obsidian</a> ·
       <a href="https://devansh-kaila.vercel.app/?theme=paper">Paper</a> ·
@@ -179,16 +178,13 @@
       <br /><br />
       <details>
         <summary><sub>BibTeX Citation</sub></summary>
-
-```bibtex
-@INPROCEEDINGS{11559418,
+<pre><code>@INPROCEEDINGS{11559418,
   author={Kaila, Devansh and Sankar, Pavan and Babu, Arjun and Krishnan, Sajitha and Gupta, Deepa},
   booktitle={2026 4th International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS)},
   title={A Progressive Deep Learning Pipeline With Attention-Enhanced Modelling for Multiclass Liver Histopathology Classification},
   year={2026},
   doi={10.1109/ICSSAS68835.2026.11559418}
-}
-```
+}</code></pre>
       </details>
     </td>
     <td width="48%" valign="top">

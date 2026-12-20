@@ -1,52 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="202" viewBox="0 0 1200 202" role="img" aria-label="Systems Engineering Pipeline: Agentic AI to Grounded RAG to Streaming and RL to Shipped Tools">
-  <rect x="0.5" y="0.5" width="1199" height="201" rx="14" fill="#f6f3ed" stroke="#dad1c3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="206" viewBox="0 0 1200 206" role="img" aria-label="Systems Engineering Pipeline: Agentic AI to Grounded RAG to Streaming and RL to Shipped Tools">
+  <rect x="0.5" y="0.5" width="1199" height="205" rx="14" fill="#f6f3ed" stroke="#dad1c3"/>
   <text x="48" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#c2410c">ARCHITECTURE &amp; CRAFT</text>
   <text x="235" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#78716c">&#183;  END-TO-END SYSTEMS, MEASURED AGAINST REAL BENCHMARKS</text>
   
   <g>
-    <rect x="48" y="54" width="258" height="122" rx="12" fill="#fffdfa" stroke="#c2410c" stroke-opacity="0.52"/>
+    <rect x="48" y="54" width="258" height="126" rx="12" fill="#fffdfa" stroke="#c2410c" stroke-opacity="0.52"/>
     <rect x="49" y="54" width="256" height="2.5" rx="1.2" fill="#c2410c" opacity="0.95"/>
     <text x="66" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#c2410c">01</text>
     <text x="88" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#1c1917">AGENTIC AI</text>
     <text x="66" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#57534e">Gemini / Claude · Tool-Calling</text>
     <text x="66" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#78716c">VS Code agents &amp; workflow loops</text>
-    <rect x="66" y="140" width="222" height="24" rx="6" fill="#efeae1" stroke="#e6dfd3"/>
-    <text x="76" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#9a3412">7,255+ IDE installs</text>
+    <rect x="66" y="142" width="222" height="26" rx="6" fill="#efeae1" stroke="#e6dfd3"/>
+    <text x="76" y="159" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#9a3412">7,255+ IDE installs</text>
   </g>
-  <line x1="309" y1="115" x2="323" y2="115" stroke="#c2410c" stroke-opacity="0.65" stroke-width="1.4"/>
-  <polygon points="327,115 321,111 321,119" fill="#c2410c"/>
+  <line x1="309" y1="117" x2="323" y2="117" stroke="#c2410c" stroke-opacity="0.65" stroke-width="1.4"/>
+  <polygon points="327,117 321,113 321,121" fill="#c2410c"/>
   <g>
-    <rect x="330" y="54" width="258" height="122" rx="12" fill="#fffdfa" stroke="#dad1c3" stroke-opacity="1"/>
+    <rect x="330" y="54" width="258" height="126" rx="12" fill="#fffdfa" stroke="#dad1c3" stroke-opacity="1"/>
     <rect x="331" y="54" width="256" height="2.5" rx="1.2" fill="#c2410c" opacity="0.32"/>
     <text x="348" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#c2410c">02</text>
     <text x="370" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#1c1917">GROUNDED RAG</text>
     <text x="348" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#57534e">FAISS · Hybrid Retrieval · Eval</text>
     <text x="348" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#78716c">PDFs, video lectures &amp; web docs</text>
-    <rect x="348" y="140" width="222" height="24" rx="6" fill="#efeae1" stroke="#e6dfd3"/>
-    <text x="358" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#9a3412">0.83/1.0 · 97% routing</text>
+    <rect x="348" y="142" width="222" height="26" rx="6" fill="#efeae1" stroke="#e6dfd3"/>
+    <text x="358" y="159" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#9a3412">0.83/1.0 · 97% routing</text>
   </g>
-  <line x1="591" y1="115" x2="605" y2="115" stroke="#c2410c" stroke-opacity="0.65" stroke-width="1.4"/>
-  <polygon points="609,115 603,111 603,119" fill="#c2410c"/>
+  <line x1="591" y1="117" x2="605" y2="117" stroke="#c2410c" stroke-opacity="0.65" stroke-width="1.4"/>
+  <polygon points="609,117 603,113 603,121" fill="#c2410c"/>
   <g>
-    <rect x="612" y="54" width="258" height="122" rx="12" fill="#fffdfa" stroke="#dad1c3" stroke-opacity="1"/>
+    <rect x="612" y="54" width="258" height="126" rx="12" fill="#fffdfa" stroke="#dad1c3" stroke-opacity="1"/>
     <rect x="613" y="54" width="256" height="2.5" rx="1.2" fill="#c2410c" opacity="0.32"/>
     <text x="630" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#c2410c">03</text>
     <text x="652" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#1c1917">STREAMING &amp; RL</text>
     <text x="630" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#57534e">Kafka · PySpark · Safe PPO</text>
     <text x="630" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#78716c">Low-latency infra &amp; autoscaling</text>
-    <rect x="630" y="140" width="222" height="24" rx="6" fill="#efeae1" stroke="#e6dfd3"/>
-    <text x="640" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#9a3412">10k/s · &lt;50ms · 0 breaches</text>
+    <rect x="630" y="142" width="222" height="26" rx="6" fill="#efeae1" stroke="#e6dfd3"/>
+    <text x="640" y="159" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#9a3412">10k/s · &lt;50ms · 0 breaches</text>
   </g>
-  <line x1="873" y1="115" x2="887" y2="115" stroke="#c2410c" stroke-opacity="0.65" stroke-width="1.4"/>
-  <polygon points="891,115 885,111 885,119" fill="#c2410c"/>
+  <line x1="873" y1="117" x2="887" y2="117" stroke="#c2410c" stroke-opacity="0.65" stroke-width="1.4"/>
+  <polygon points="891,117 885,113 885,121" fill="#c2410c"/>
   <g>
-    <rect x="894" y="54" width="258" height="122" rx="12" fill="#fffdfa" stroke="#dad1c3" stroke-opacity="1"/>
+    <rect x="894" y="54" width="258" height="126" rx="12" fill="#fffdfa" stroke="#dad1c3" stroke-opacity="1"/>
     <rect x="895" y="54" width="256" height="2.5" rx="1.2" fill="#c2410c" opacity="0.32"/>
     <text x="912" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#c2410c">04</text>
     <text x="934" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#1c1917">SHIPPED TOOLS</text>
     <text x="912" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#57534e">FastAPI · React · TypeScript</text>
     <text x="912" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#78716c">End-to-end tested &amp; deployed</text>
-    <rect x="912" y="140" width="222" height="24" rx="6" fill="#efeae1" stroke="#e6dfd3"/>
-    <text x="922" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#9a3412">4 live apps · 2 extensions</text>
+    <rect x="912" y="142" width="222" height="26" rx="6" fill="#efeae1" stroke="#e6dfd3"/>
+    <text x="922" y="159" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#9a3412">4 live apps · 2 extensions</text>
   </g>
 </svg>

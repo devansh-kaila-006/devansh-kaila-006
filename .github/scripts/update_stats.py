@@ -141,30 +141,30 @@ def render_telemetry(mode: str, t: dict, s: dict) -> str:
         bar = ""
         if is_primary:
             bar = (
-                f'<rect x="{x+18}" y="131" width="222" height="4" rx="2" fill="{t["bar_bg"]}"/>'
-                f'<rect x="{x+18}" y="131" width="{ide_pct}" height="4" rx="2" fill="{t["accent"]}"/>'
+                f'<rect x="{x+18}" y="137" width="222" height="4" rx="2" fill="{t["bar_bg"]}"/>'
+                f'<rect x="{x+18}" y="137" width="{ide_pct}" height="4" rx="2" fill="{t["accent"]}"/>'
             )
         else:
             bar = (
-                f'<rect x="{x+18}" y="131" width="222" height="1.5" rx="0.8" fill="{t["border_soft"]}"/>'
+                f'<rect x="{x+18}" y="137" width="222" height="1.5" rx="0.8" fill="{t["border_soft"]}"/>'
             )
         card_svg.append(f'''
   <g>
-    <rect x="{x}" y="44" width="{w}" height="104" rx="12" fill="{t['surface']}" stroke="{stroke}" stroke-opacity="{op}"/>
+    <rect x="{x}" y="44" width="{w}" height="110" rx="12" fill="{t['surface']}" stroke="{stroke}" stroke-opacity="{op}"/>
     <text x="{x+18}" y="66" font-family="{MONO}" font-size="9.8" font-weight="600" letter-spacing="0.9" fill="{t['muted']}">{label}</text>
     <text x="{x+18}" y="100" font-family="{SANS}" font-size="31" font-weight="750" letter-spacing="-0.8" fill="{t['accent'] if is_primary else t['fg']}">{val}</text>
-    <text x="{x+18}" y="121" font-family="{MONO}" font-size="10.2" fill="{t['fg2']}">{sub}</text>
+    <text x="{x+18}" y="123" font-family="{MONO}" font-size="10.2" fill="{t['fg2']}">{sub}</text>
     {bar}
   </g>''')
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="192" viewBox="0 0 1200 192" role="img" aria-label="Live telemetry: {combined} Open VSX downloads, 96.5% IEEE ICSSAS 2026 accuracy, 5x DataCamp Associate certifications, {s['public_repos']} public repositories">
-  <rect x="0.5" y="0.5" width="1199" height="191" rx="14" fill="{t['bg']}" stroke="{t['border']}"/>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="198" viewBox="0 0 1200 198" role="img" aria-label="Live telemetry: {combined} Open VSX downloads, 96.5% IEEE ICSSAS 2026 accuracy, 5x DataCamp Associate certifications, {s['public_repos']} public repositories">
+  <rect x="0.5" y="0.5" width="1199" height="197" rx="14" fill="{t['bg']}" stroke="{t['border']}"/>
   <circle cx="54" cy="24" r="3.6" fill="{t['live']}"/>
   <text x="65" y="28" font-family="{MONO}" font-size="10.8" font-weight="700" letter-spacing="1.1" fill="{t['fg']}">LIVE TELEMETRY</text>
   <text x="192" y="28" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">&#183;  OPEN-VSX.ORG + GITHUB API  &#183;  {html.escape(s['primary_langs'].upper())}</text>
   <text x="1152" y="28" text-anchor="end" font-family="{MONO}" font-size="10.2" fill="{t['muted']}">SYNCED {s['updated']} UTC</text>
   {''.join(card_svg)}
-  <text x="48" y="172" font-family="{MONO}" font-size="9.8" fill="{t['muted']}">Agentic IDE Assistant v{s['ide_ver']} ({ide_str})  &#183;  Standup Autobot v{s['autobot_ver']} ({bot_str})  &#183;  Auto-updated daily via GitHub Actions</text>
+  <text x="48" y="178" font-family="{MONO}" font-size="9.8" fill="{t['muted']}">Agentic IDE Assistant v{s['ide_ver']} ({ide_str})  &#183;  Standup Autobot v{s['autobot_ver']} ({bot_str})  &#183;  Auto-updated daily via GitHub Actions</text>
 </svg>
 '''
 
