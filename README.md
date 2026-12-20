@@ -175,17 +175,6 @@
       <a href="https://ieeexplore.ieee.org/document/11559418/">Read on IEEE Xplore ↗</a> ·
       <a href="https://devansh-kaila.vercel.app/research">Citation Inspector ↗</a> ·
       <a href="https://devansh-kaila.vercel.app/work/liver-histopathology">Case Study ↗</a>
-      <br /><br />
-      <details>
-        <summary><sub>BibTeX Citation</sub></summary>
-<pre><code>@INPROCEEDINGS{11559418,
-  author={Kaila, Devansh and Sankar, Pavan and Babu, Arjun and Krishnan, Sajitha and Gupta, Deepa},
-  booktitle={2026 4th International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS)},
-  title={A Progressive Deep Learning Pipeline With Attention-Enhanced Modelling for Multiclass Liver Histopathology Classification},
-  year={2026},
-  doi={10.1109/ICSSAS68835.2026.11559418}
-}</code></pre>
-      </details>
     </td>
     <td width="48%" valign="top">
       <strong>5× DataCamp Associate Certified</strong> · <code>Jul – Aug 2026</code><br /><br />
@@ -198,6 +187,20 @@
     </td>
   </tr>
 </table>
+
+<details>
+  <summary><sub>BibTeX Citation — IEEE ICSSAS 2026 (Doc ID 11559418)</sub></summary>
+
+```bibtex
+@INPROCEEDINGS{11559418,
+  author={Kaila, Devansh and Sankar, Pavan and Babu, Arjun and Krishnan, Sajitha and Gupta, Deepa},
+  booktitle={2026 4th International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS)},
+  title={A Progressive Deep Learning Pipeline With Attention-Enhanced Modelling for Multiclass Liver Histopathology Classification},
+  year={2026},
+  doi={10.1109/ICSSAS68835.2026.11559418}
+}
+```
+</details>
 
 <br />
 
