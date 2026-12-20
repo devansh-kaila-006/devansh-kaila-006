@@ -4,6 +4,7 @@
 
 I build agentic AI systems that act inside real tools—not just chat interfaces: LLM-powered products grounded in real data, taking real actions across APIs, and evaluated end-to-end.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-devansh--kaila.vercel.app-F59E0B?style=flat&logo=vercel&logoColor=white)](https://devansh-kaila.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devansh--kaila-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devansh-kaila/)
 [![Open VSX - Agentic IDE Assistant](https://img.shields.io/badge/Open%20VSX-Agentic%20IDE%20Assistant%20(7.2K%2B)-C160EF?style=flat&logo=eclipseide&logoColor=white)](https://open-vsx.org/extension/devansh-kaila-006/agentic-ide-assistant)
 [![Open VSX - Standup Autobot](https://img.shields.io/badge/Open%20VSX-Standup%20Autobot%20(6.7K%2B)-C160EF?style=flat&logo=eclipseide&logoColor=white)](https://open-vsx.org/extension/devansh-kaila-006/standup-autobot)
@@ -13,9 +14,9 @@ I build agentic AI systems that act inside real tools—not just chat interfaces
 
 ### Experience & Leadership
 
-- **Forward Deployed Engineer Intern — [Sagepilot AI](https://www.sagepilot.ai)** *(Nov 2026 – Present · Bengaluru, On-site)*  
+- **Forward Deployed Engineer Intern — [Sagepilot AI](https://www.sagepilot.ai)** *(Nov 2026 – Present · Bengaluru, On-site)*
   Building and deploying autonomous AI agents that execute end-to-end operational workflows across real business tools and backend systems.
-- **Ex-Technical Lead — [NEURØN AI Club](https://www.neuron-ai.club/), Amrita Vishwa Vidyapeetham** *(Feb 2026 – Sep 2026 · Bengaluru)*  
+- **Ex-Technical Lead — [NEURØN AI Club](https://www.neuron-ai.club/), Amrita Vishwa Vidyapeetham** *(Feb 2026 – Sep 2026 · Bengaluru)*
   Architected and shipped the club's full-stack AI community platform end-to-end (React, TypeScript, Supabase, PostgreSQL), including a 60 FPS neural-network visualization rendering 100+ nodes.
 
 ---
@@ -35,9 +36,9 @@ I build agentic AI systems that act inside real tools—not just chat interfaces
 
 ### Research & Certifications
 
-- **IEEE Published Paper — ICSSAS 2026** *(May 2026)*  
+- **[IEEE Published Paper — ICSSAS 2026](https://ieeexplore.ieee.org/document/11559418/)** *(May 2026)*
   *A Progressive Deep Learning Pipeline with Attention-Enhanced Modelling for Multiclass Liver Histopathology Classification* — **96.5%** multiclass accuracy with explainable attention maps for clinical auditability.
-- **5× DataCamp Associate Certified** *(Jul – Aug 2026)*  
+- **5× DataCamp Associate Certified** *(Jul – Aug 2026)*
   AI Engineer for Developers (`AIEDA0011374227391`) · AI Engineer for Data Scientists (`AEDS0013008245394`) · Associate Data Engineer (`DEA0015450886035`) · Associate Data Scientist (`DSA0013797599523`) · Associate Data Analyst (`DAA0013273151081`)
 
 ---
@@ -50,4 +51,4 @@ I build agentic AI systems that act inside real tools—not just chat interfaces
 
 ---
 
-Always happy to connect on agentic AI, applied ML systems, developer tooling, and engineering roles — reach out on [LinkedIn](https://www.linkedin.com/in/devansh-kaila/).
+Explore full case studies, interactive architecture diagrams, and live Open VSX telemetry at [devansh-kaila.vercel.app](https://devansh-kaila.vercel.app/) · Always happy to connect on agentic AI, applied ML systems, developer tooling, and engineering roles — reach out on [LinkedIn](https://www.linkedin.com/in/devansh-kaila/).
