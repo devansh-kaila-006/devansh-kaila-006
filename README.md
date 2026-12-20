@@ -152,9 +152,9 @@
 
 ### Live Shipped Tools
 
-| [NEURØN AI Club](https://www.neuron-ai.club/) | [DataLens](https://data-lens-five.vercel.app/) | [Cartographer](https://cartographer-viewer.vercel.app/) | [Time Capsule](https://neuron-time-capsule.vercel.app/) |
-| :---: | :---: | :---: | :---: |
-| Community AI hub · [src](https://github.com/devansh-kaila-006/neuron-ai-club) | Dataset inspection · [src](https://github.com/devansh-kaila-006/DataLens) | Visual viewer · [src](https://github.com/devansh-kaila-006/cartographer) | Club archive · [src](https://github.com/devansh-kaila-006/neuron-time-capsule) |
+| [NEURØN AI Club](https://www.neuron-ai.club/) | [DataLens](https://data-lens-five.vercel.app/) | [Cartographer](https://cartographer-viewer.vercel.app/) |
+| :---: | :---: | :---: |
+| Community AI hub · [src](https://github.com/devansh-kaila-006/neuron-ai-club) | Dataset inspection · [src](https://github.com/devansh-kaila-006/DataLens) | Visual viewer · [src](https://github.com/devansh-kaila-006/cartographer) |
 
 <br />
 
