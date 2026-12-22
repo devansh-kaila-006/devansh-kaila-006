@@ -84,7 +84,7 @@
     <td width="50%" valign="top">
       <strong>01 · Agentic IDE Assistant</strong> &nbsp;<code>Agentic AI</code><br />
       <sub>VS Code extension with silent local RAG indexing (<code>.agentic/index.json</code>), streamed Gemini responses, inline Code Lenses, and one-click traceback debugging.</sub><br /><br />
-      <strong><!-- OPENVSX_IDE_START -->7,272+<!-- OPENVSX_IDE_END --> downloads</strong> · <code>&gt;80%↓</code> perceived latency<br />
+      <strong><!-- OPENVSX_IDE_START -->7,287+<!-- OPENVSX_IDE_END --> downloads</strong> · <code>&gt;80%↓</code> perceived latency<br />
       <a href="https://github.com/devansh-kaila-006/Next-Gen">Repo</a> ·
       <a href="https://open-vsx.org/extension/devansh-kaila-006/agentic-ide-assistant">Open VSX</a> ·
       <a href="https://devansh-kaila.vercel.app/work/agentic-ide">Case Study ↗</a>
@@ -92,7 +92,7 @@
     <td width="50%" valign="top">
       <strong>02 · Standup Autobot</strong> &nbsp;<code>Dev Tooling</code><br />
       <sub>Privacy-first VS Code extension tracking developer activity 100% locally (zero external telemetry) and synthesizing daily standups via Gemini Flash.</sub><br /><br />
-      <strong><!-- OPENVSX_BOT_START -->6,807+<!-- OPENVSX_BOT_END --> downloads</strong> · <code>400+</code> developers globally<br />
+      <strong><!-- OPENVSX_BOT_START -->6,821+<!-- OPENVSX_BOT_END --> downloads</strong> · <code>400+</code> developers globally<br />
       <a href="https://github.com/devansh-kaila-006/standup-autobot">Repo</a> ·
       <a href="https://open-vsx.org/extension/devansh-kaila-006/standup-autobot">Open VSX</a> ·
       <a href="https://devansh-kaila.vercel.app/work/standup-autobot">Case Study ↗</a>
@@ -229,5 +229,5 @@
     <a href="mailto:devanshkaila06@gmail.com">devanshkaila06@gmail.com</a> &nbsp;·&nbsp;
     <a href="mailto:devanshkaila.2006@gmail.com">devanshkaila.2006@gmail.com</a>
   </p>
-  <sub><!-- OPENVSX_TOTAL_START -->14,079+<!-- OPENVSX_TOTAL_END --> combined Open VSX downloads · Telemetry synced daily via GitHub Actions · Source: <a href="https://github.com/devansh-kaila-006/portfolio">portfolio</a></sub>
+  <sub><!-- OPENVSX_TOTAL_START -->14,108+<!-- OPENVSX_TOTAL_END --> combined Open VSX downloads · Telemetry synced daily via GitHub Actions · Source: <a href="https://github.com/devansh-kaila-006/portfolio">portfolio</a></sub>
 </div>
