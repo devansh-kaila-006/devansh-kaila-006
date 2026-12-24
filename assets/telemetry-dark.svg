@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="198" viewBox="0 0 1200 198" role="img" aria-label="Live telemetry: 14,125+ Open VSX downloads, 96.5% IEEE ICSSAS 2026 accuracy, 5x DataCamp Associate certifications, 20 public repositories">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="198" viewBox="0 0 1200 198" role="img" aria-label="Live telemetry: 14,153+ Open VSX downloads, 96.5% IEEE ICSSAS 2026 accuracy, 5x DataCamp Associate certifications, 20 public repositories">
   <rect x="0.5" y="0.5" width="1199" height="197" rx="14" fill="#11100e" stroke="#2d2822"/>
   <circle cx="54" cy="24" r="3.6" fill="#10b981"/>
   <text x="65" y="28" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="700" letter-spacing="1.1" fill="#f4f1ea">LIVE TELEMETRY</text>
   <text x="192" y="28" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#82796c">&#183;  OPEN-VSX.ORG + GITHUB API  &#183;  TYPESCRIPT &amp; PYTHON</text>
-  <text x="1152" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#82796c">SYNCED 2026-12-23 UTC</text>
+  <text x="1152" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#82796c">SYNCED 2026-12-24 UTC</text>
   
   <g>
     <rect x="48" y="44" width="258" height="110" rx="12" fill="#171512" stroke="#f59e0b" stroke-opacity="0.55"/>
     <text x="66" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="600" letter-spacing="0.9" fill="#82796c">OPEN VSX DOWNLOADS</text>
-    <text x="66" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="750" letter-spacing="-0.8" fill="#f59e0b">14,125+</text>
-    <text x="66" y="123" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#b5ada0">7,295 IDE &#183; 6,830 Autobot</text>
+    <text x="66" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="750" letter-spacing="-0.8" fill="#f59e0b">14,153+</text>
+    <text x="66" y="123" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#b5ada0">7,307 IDE &#183; 6,846 Autobot</text>
     <rect x="66" y="137" width="222" height="4" rx="2" fill="#24201b"/><rect x="66" y="137" width="115" height="4" rx="2" fill="#f59e0b"/>
   </g>
   <g>
@@ -33,5 +33,5 @@
     <text x="912" y="123" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#b5ada0">Latest push 2026-12-20</text>
     <rect x="912" y="137" width="222" height="1.5" rx="0.8" fill="#231f1a"/>
   </g>
-  <text x="48" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#82796c">Agentic IDE Assistant v0.0.4 (7,295)  &#183;  Standup Autobot v2.0.2 (6,830)  &#183;  Auto-updated daily via GitHub Actions</text>
+  <text x="48" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#82796c">Agentic IDE Assistant v0.0.4 (7,307)  &#183;  Standup Autobot v2.0.2 (6,846)  &#183;  Auto-updated daily via GitHub Actions</text>
 </svg>
